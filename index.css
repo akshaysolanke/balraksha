@@ -1,0 +1,562 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* upper header */
+.upper{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: white;
+}
+.upper-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+.upper-right a{
+    color: white;
+    text-decoration: none;
+}
+
+.navbar ul a{
+    text-decoration: none;
+    color: #333333;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 0 10px;
+}
+
+/* lower header navbar */
+.nav-item:hover{
+    background-color: #E5AF35;
+    border-radius: 8px;
+}
+/* nav links */
+.nav-item {
+    align-items: center;
+    position: relative;
+    padding: 8px 15px;
+    justify-content: center;
+    display: flex;
+    z-index: 1;
+}
+/* about nav link */
+.aboutlinks{
+   position: absolute;
+   color: black;
+   box-shadow: 0 0 10px black;
+   width: 220px;
+   top: 100%;
+   background: #e5b035ca;
+   border-radius: 15px;
+   visibility: hidden;
+   transform: translateY(50px);
+   transition: 0.1s;
+}
+
+.nav-item:hover .aboutlinks{
+    visibility: visible;
+    transform: translateY(4px);
+}
+.aboutlinks ul{
+    list-style: none;
+     padding: 0px;
+}
+.aboutlinks ul li{
+    padding: 10px;
+    font-weight: 700;
+}
+.aboutlinks ul li a{
+  font-size: 16px;
+}
+
+.aboutlinks ul li:hover{
+    background-color: #E5AF35;
+}
+/* What we do nav link */
+.whatlinks{
+   position: absolute;
+   color: black;
+   box-shadow: 0 0 10px black;
+   width: 200px;
+   top: 100%;
+   background: #e5b035ca;
+   border-radius: 15px;
+   visibility: hidden;
+   transform: translateY(50px);
+   transition: 0.1s;
+}
+.nav-item:hover .whatlinks{
+    visibility: visible;
+    transform: translateY(4px);
+}
+.whatlinks ul{
+    list-style: none;
+    padding: 0px;
+}
+.whatlinks ul li{
+    padding: 10px;
+    font-weight: 700;
+}
+.whatlinks ul li a{
+  font-size: 16px;
+}
+.whatlinks ul li:hover{
+    background-color: #E5AF35;
+}
+/* partnership nav link*/
+.partnership{
+   position: absolute;
+   color: black;
+   box-shadow: 0 0 10px black;
+   width: 220px;
+   top: 100%;
+   background: #e5b035ca;
+   border-radius: 15px;
+   visibility: hidden;
+   transform: translateY(50px);
+   transition: 0.1s;
+}
+
+.nav-item:hover .partnership{
+    visibility: visible;
+    transform: translateY(4px);
+}
+
+.partnership ul{
+    list-style: none;
+    padding: 0px;
+}
+.partnership ul li{
+    padding: 10px;
+    font-weight: 700;
+}
+.partnership ul li a{
+   font-size: 16px;
+}
+.partnership ul li:hover{
+   background-color: #E5AF35;
+}
+
+/* Get nav link */
+
+.Get{
+    position: absolute;
+    background-color: #e5b035ca;
+    width: 180px;
+    top: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    visibility: hidden;
+    transform: translateY(50px);
+    transition: 0.1s;
+}
+.nav-item:hover .Get{
+    visibility: visible;
+    transform: translateY(4px);
+}
+.Get ul{
+    list-style: none;
+    padding: 0px;
+}
+.Get ul li{
+    padding: 10px;
+    
+}
+.Get ul li a{
+    font-size: 16px;
+
+}
+.Get ul li:hover{
+    background-color: #E5AF35;
+
+}
+
+/* Resources nav links */
+
+.Resources{
+    position: absolute;
+    width: 180px;
+    background-color: #e5b035ca;
+    top: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    transform: translateY(40px);
+    transition: 0.1s;
+    visibility: hidden;
+}
+
+.nav-item:hover .Resources{
+    visibility: visible;
+    transform: translateY(4px);
+}
+
+.Resources ul{
+    list-style: none;
+    padding: 0px;
+}
+.Resources ul li{
+    padding: 10px 15px;
+}
+.Resources ul li a{
+    font-size: 16px;
+}
+.Resources ul li:hover{
+    background-color: #E5AF35;
+}
+/* carousel content */
+.respcarousel-img{
+    display: none;
+    object-fit: cover;
+    width: 100%;
+}
+.cantent{
+    width: 33.4%;
+    height: 600px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 50px;
+    
+}
+.cantent h2{
+    color: white;
+    font-weight: 900;
+}
+
+.reportheight{
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.readnow{
+    background-color: #5b595997;
+}
+
+.readnow:hover {
+    background-color: #5b5959;
+}
+
+.bhavishya-bt{
+    background-color: #F8B5C4;
+    color: white;
+    padding: 7px 13px;
+    border: none;
+    border-radius: 5px;
+}
+
+.bhavishya-bt:hover{
+    background-color: #FF5170;
+}
+/* fields of work */
+.workboxs{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    overflow-x: auto;
+}
+
+.workbox{
+    width: 140px;
+    height: 170px;
+    
+}
+.workbox img{
+    width: 120px;
+    height: 120px;
+    margin-left: 10px;
+}
+
+.workbox h5{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 700;
+    padding-top: 15px;
+}
+/* work row  */
+
+.workrow{
+    border-radius: 25px;
+}
+.workrow .workimg{
+    height: 100%;
+    width: 100%;
+}
+
+.workrow .workimg img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 25px;
+    border-bottom-left-radius: 25px;
+}
+
+.knowmore{
+    background-color: #17AEBA; 
+    border: none; color: white;
+    padding: 8px 13px; 
+    border-radius: 8px;
+    font-weight: 700;
+}
+
+.knowmore:hover{
+    background-color: #007A84;
+}
+/* live of img  */
+.liveimgBox{
+    width: 100%;
+    height: 500px;
+}
+
+.liveimgBox img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* live img responsive */
+.respliveimgBox{
+    width: 100%;
+    height: 100%;
+    display: none;
+}
+
+.respliveimgBox img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.mapheading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #DA291C;
+    font-weight: 700;
+    font-size: 29px;
+}
+
+/* stories box */
+
+.storiesBox{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    overflow-x: auto;
+
+}
+.storiesBox .storybox{
+    padding: 5px 5px;
+}
+
+.storiesBox .storybox .simgbox{
+    height: 350px;
+    
+}
+.storiesBox .storybox .simgbox img{
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.storybt{
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-weight: 700;
+    background-color: #9F9F9F;
+    border-radius: 5px;
+}
+
+.storybt:hover{
+    background-color: #575757;
+}
+
+.a-readbt{
+    border: none;
+    padding: 10px 15px;
+    color: white;
+    background-color: #C62828;
+    border-radius: 6px;
+}
+
+/* certificate carousel  */
+.cerificatesBox{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.certificateBox{
+    width: 17%;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    height: 370px;
+}
+
+/* bolgs section */
+
+.donateBox{
+    width: 100%;
+    background-color: #E7E7E7;
+    border-radius: 20px;
+    padding: 20px;
+}
+.donateimgBox{
+    width: 100%;
+    height: 250px;
+}
+.donateimgBox img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px !important;
+}
+
+.butn {
+    border: none;
+    width: 100%;
+    padding: 12px 0;
+    opacity: 0.7;
+    color: white;
+    font-size: 18px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+.butn:hover{
+    opacity: 1;
+}
+
+.goodimg{
+   position: relative;
+   float: right;
+   margin-top: -67px;
+   margin-right: 13px;
+}
+
+/* take action part */
+.takeaction{
+    background: url("https://balrakshabharat.org/wp-content/themes/ngo/images/nwhmpg/actionbg.webp");
+    background-size: cover;
+    width: 100%;
+    height: 420px;
+}
+
+.actionBox{
+    width: 100%;
+    height: 350px;
+    margin-top: 40px;
+    position: relative;
+}
+
+.actionBox img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+.actionbt{
+    position: absolute;
+    top: 80%;
+    left: 35%; 
+   
+}
+
+/* rate box  */
+.ratesbox{
+    display: flex;
+    justify-content: space-evenly;
+    overflow-x: auto !important;
+    scroll-behavior: smooth;
+}
+.ratebox{
+    padding:30px;
+    width: 45%;
+    border-radius: 40px;
+    box-shadow: 0 0 10px #E3E1E1;
+    /* below property is used for width at scroll time */
+    min-width: 450px; 
+}
+
+.imgicon{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.imgicon img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.ratequama{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    padding-right: 40px;
+}
+/* footer part started  */
+.followimages{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+.footerlist{
+    display: flex;
+    gap: 60px;
+}
+
+.footerlist ul{
+    list-style: none;
+    padding: 0;
+}
+.footerhoverlists{
+    padding: 0;
+    font-size: 14px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+.footerhoverlists li:hover{
+    color: red;
+    cursor: pointer;
+}
+@media (max-width:700px) {
+    .carousel-img{
+        display: none;
+    }
+    .respcarousel-img{
+        display: block;
+    }
+    .cantent{
+        position: relative;
+        width: 100%;
+        height: 330px;
+        padding: 20px;
+    }
+    .liveimgBox{
+        display: none;
+    }
+    .respliveimgBox{
+        display: block;
+    }
+    .cerificatesBox{
+        flex-wrap: wrap;
+    }
+    .certificateBox{
+        width: 50%;
+    }
+
+}
+

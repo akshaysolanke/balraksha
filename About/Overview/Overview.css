@@ -1,0 +1,305 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* upper header */
+.upper{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: white;
+}
+.upper-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+.upper-right a{
+    color: white;
+    text-decoration: none;
+}
+
+.navbar ul a{
+    text-decoration: none;
+    color: #333333;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 0 10px;
+}
+
+/* lower header navbar */
+.nav-item:hover{
+    background-color: #E5AF35;
+    border-radius: 8px;
+}
+/* nav links */
+.nav-item {
+    align-items: center;
+    position: relative;
+    padding: 8px 15px;
+    justify-content: center;
+    display: flex;
+    z-index: 1;
+}
+/* about nav link */
+.aboutlinks{
+   position: absolute;
+   color: black;
+   box-shadow: 0 0 10px black;
+   width: 220px;
+   top: 100%;
+   background: #e5b035ca;
+   border-radius: 15px;
+   visibility: hidden;
+   transform: translateY(50px);
+   transition: 0.1s;
+}
+
+.nav-item:hover .aboutlinks{
+    visibility: visible;
+    transform: translateY(4px);
+}
+.aboutlinks ul{
+    list-style: none;
+     padding: 0px;
+}
+.aboutlinks ul li{
+    padding: 10px;
+    font-weight: 700;
+}
+.aboutlinks ul li a{
+  font-size: 16px;
+}
+
+.aboutlinks ul li:hover{
+    background-color: #E5AF35;
+}
+/* What we do nav link */
+.whatlinks{
+   position: absolute;
+   color: black;
+   box-shadow: 0 0 10px black;
+   width: 200px;
+   top: 100%;
+   background: #e5b035ca;
+   border-radius: 15px;
+   visibility: hidden;
+   transform: translateY(50px);
+   transition: 0.1s;
+}
+.nav-item:hover .whatlinks{
+    visibility: visible;
+    transform: translateY(4px);
+}
+.whatlinks ul{
+    list-style: none;
+    padding: 0px;
+}
+.whatlinks ul li{
+    padding: 10px;
+    font-weight: 700;
+}
+.whatlinks ul li a{
+  font-size: 16px;
+}
+.whatlinks ul li:hover{
+    background-color: #E5AF35;
+}
+/* partnership nav link*/
+.partnership{
+   position: absolute;
+   color: black;
+   box-shadow: 0 0 10px black;
+   width: 220px;
+   top: 100%;
+   background: #e5b035ca;
+   border-radius: 15px;
+   visibility: hidden;
+   transform: translateY(50px);
+   transition: 0.1s;
+}
+
+.nav-item:hover .partnership{
+    visibility: visible;
+    transform: translateY(4px);
+}
+
+.partnership ul{
+    list-style: none;
+    padding: 0px;
+}
+.partnership ul li{
+    padding: 10px;
+    font-weight: 700;
+}
+.partnership ul li a{
+   font-size: 16px;
+}
+.partnership ul li:hover{
+   background-color: #E5AF35;
+}
+
+/* Get nav link */
+
+.Get{
+    position: absolute;
+    background-color: #e5b035ca;
+    width: 180px;
+    top: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    visibility: hidden;
+    transform: translateY(50px);
+    transition: 0.1s;
+}
+.nav-item:hover .Get{
+    visibility: visible;
+    transform: translateY(4px);
+}
+.Get ul{
+    list-style: none;
+    padding: 0px;
+}
+.Get ul li{
+    padding: 10px;
+    
+}
+.Get ul li a{
+    font-size: 16px;
+
+}
+.Get ul li:hover{
+    background-color: #E5AF35;
+
+}
+
+/* Resources nav links */
+
+.Resources{
+    position: absolute;
+    width: 180px;
+    background-color: #e5b035ca;
+    top: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    transform: translateY(40px);
+    transition: 0.1s;
+    visibility: hidden;
+}
+
+.nav-item:hover .Resources{
+    visibility: visible;
+    transform: translateY(4px);
+}
+
+.Resources ul{
+    list-style: none;
+    padding: 0px;
+}
+.Resources ul li{
+    padding: 10px 15px;
+}
+.Resources ul li a{
+    font-size: 16px;
+}
+.Resources ul li:hover{
+    background-color: #E5AF35;
+}
+/* main page design */
+
+/* img hover design */
+.main-box{
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow-y: hidden;
+}
+.j-imgbox{
+    width: 100%;
+    height: 100%;
+}
+.j-imgbox img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.j-imgbox .btn-center{
+    position: absolute;
+    top: 80%;
+    right: 40%;
+    padding: 14px 32px;
+}
+.hiddenbox{
+    width: 100%;
+    height: 100%;
+    background-color: #4FABB8;
+    position: absolute;
+    top: 0;
+    visibility: hidden;
+    transform: translateY(500px);
+    transition: 0.5s;
+}
+.main-box:hover .hiddenbox{
+    visibility: visible;
+    transform: translateY(0px);
+}
+
+/* filter img design */
+
+.filterimgbox{
+    width: 100%;
+    height: 600px;
+    padding: 10px;
+}
+.filterimgbox img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+}
+.filterimgbox img:hover{
+    filter: none;
+}
+/* contact form design */
+.contactform{
+    width: 100%;
+    background-color: #FAF8F3;
+    padding: 25px;
+}
+.contactform form input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    outline: none;
+}
+/* footer part started  */
+.followimages{
+    gap: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+/* footer style */
+.footerlist{
+    display: flex;
+    gap: 60px;
+}
+
+.footerlist ul{
+    list-style: none;
+    padding: 0;
+}
+.footerhoverlists{
+    padding: 0;
+    font-size: 14px;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+.footerhoverlists li:hover{
+    color: red;
+    cursor: pointer;
+}
+
